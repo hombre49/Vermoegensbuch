@@ -1,31 +1,31 @@
 {
   "quelle": "gold.de",
-  "stand": "2026-12-10",
-  "spot_eur": 3421.9,
+  "stand": "2026-12-11",
+  "spot_eur": 3444.55,
   "produkte": {
     "kr110": {
       "name": "Krügerrand 1/10 oz",
       "url": "https://www.gold.de/kaufen/goldmuenzen/kruegerrand/?stkl=1%2F10+oz",
       "feinunzen": 0.1,
-      "preis": 366.88,
-      "stand": "2026-12-10",
+      "preis": 368.86,
+      "stand": "2026-12-11",
       "fehler": false,
       "ankauf_fehler": false,
-      "ankauf": 359.69,
-      "ankauf_stand": "2026-12-10",
+      "ankauf": 361.63,
+      "ankauf_stand": "2026-12-11",
       "ankauf_haendler": "Heubach Edelmetalle"
     },
     "cb50": {
       "name": "CombiBar 50 × 1 g",
       "url": "https://www.gold.de/kaufen/goldbarren/tafeln-kombi-barren/",
       "feinunzen": 1.607537,
-      "preis": 5667.71,
-      "stand": "2026-12-10",
+      "preis": 5695.41,
+      "stand": "2026-12-11",
       "fehler": false,
       "ankauf_fehler": false,
-      "ankauf": 5483.58,
-      "ankauf_stand": "2026-12-10",
-      "ankauf_haendler": "ESG Edelmetall-Service"
+      "ankauf": 5510.88,
+      "ankauf_stand": "2026-12-11",
+      "ankauf_haendler": "philoro Edelmetalle"
     }
   }
 }
