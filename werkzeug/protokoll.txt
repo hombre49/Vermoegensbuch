@@ -1,15 +1,15 @@
-Lauf vom 2026-12-12 10:59 UTC
+Lauf vom 2026-12-12 22:19 UTC
 [Kauf] Krügerrand 1/10 oz: 370.20 EUR (Gold 3450.45 EUR/oz)
 [Kauf] CombiBar 50 × 1 g: 5714.44 EUR (Gold 3450.45 EUR/oz)
 [Browser] Krügerrand 1/10 oz
-  Kaufen-Ansicht: 25946 Zeichen, 124 Beträge
+  Kaufen-Ansicht: 25733 Zeichen, 120 Beträge
   Liste geändert durch Adresse mit load=verkaufen
-  Verkaufen-Ansicht: 27877 Zeichen, 50 Gebote erkannt
+  Verkaufen-Ansicht: 27880 Zeichen, 50 Gebote erkannt
   Nachgeladene Adressen bei gold.de: https://www.gold.de/ajax/preisvergleich23.php, https://www.gold.de/cache/api.json, https://www.gold.de/cdn/js/chosen.jquery.js, https://www.gold.de/cdn/js/cms/preisvergleich23.js, https://www.gold.de/cdn/js/slidebars.js, https://www.gold.de/cdn/js/spinners/spinners.min.js
 [Browser] CombiBar 50 × 1 g
-  Kaufen-Ansicht: 22211 Zeichen, 149 Beträge
+  Kaufen-Ansicht: 22218 Zeichen, 149 Beträge
   Liste geändert durch Adresse mit load=verkaufen
-  Verkaufen-Ansicht: 20355 Zeichen, 39 Gebote erkannt
+  Verkaufen-Ansicht: 20366 Zeichen, 39 Gebote erkannt
   Nachgeladene Adressen bei gold.de: https://www.gold.de/cache/api.json
        363.26 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1993
        363.26 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1994
