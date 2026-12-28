@@ -1,27 +1,27 @@
-Lauf vom 2026-12-27 13:28 UTC
-[Kauf] Krügerrand 1/10 oz: 370.58 EUR (Gold 3392.00 EUR/oz)
-[Kauf] CombiBar 50 × 1 g: 5453.00 EUR (Gold 3392.00 EUR/oz)
+Lauf vom 2026-12-28 16:50 UTC
+[Kauf] Krügerrand 1/10 oz: 357.93 EUR (Gold 3366.65 EUR/oz)
+[Kauf] CombiBar 50 × 1 g: 5409.50 EUR (Gold 3365.05 EUR/oz)
 [Browser] Krügerrand 1/10 oz
-  Kaufen-Ansicht: 24437 Zeichen, 95 Beträge
+  Kaufen-Ansicht: 24672 Zeichen, 99 Beträge
   Liste geändert durch Adresse mit load=verkaufen
-  Verkaufen-Ansicht: 27838 Zeichen, 50 Gebote erkannt
+  Verkaufen-Ansicht: 27850 Zeichen, 50 Gebote erkannt
   Nachgeladene Adressen bei gold.de: https://www.gold.de/ajax/preisvergleich23.php, https://www.gold.de/cache/api.json, https://www.gold.de/cdn/js/chosen.jquery.js, https://www.gold.de/cdn/js/cms/preisvergleich23.js, https://www.gold.de/cdn/js/slidebars.js, https://www.gold.de/cdn/js/spinners/spinners.min.js
 [Browser] CombiBar 50 × 1 g
-  Kaufen-Ansicht: 19706 Zeichen, 107 Beträge
+  Kaufen-Ansicht: 20578 Zeichen, 119 Beträge
   Liste geändert durch Adresse mit load=verkaufen
-  Verkaufen-Ansicht: 20046 Zeichen, 37 Gebote erkannt
+  Verkaufen-Ansicht: 21683 Zeichen, 46 Gebote erkannt
   Nachgeladene Adressen bei gold.de: https://www.gold.de/cache/api.json
-       357.12 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1993
-       357.12 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1994
-       357.12 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1995
-       357.12 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1996
-       357.12 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1997
-       357.12 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1998
-[Ankauf] Krügerrand 1/10 oz: 357.12 EUR bei Heubach Edelmetalle
-      5427.28 EUR | philoro Edelmetalle | Paket: 50 x 1 g, UnityBox philoro, LBMA-zertifiziert
-      5427.28 EUR | philoro Edelmetalle | Paket: 50 x 1 g, philoro
-      5420.28 EUR | philoro Edelmetalle | Paket: 50 x 1 g, CombiBar verschiedene Hersteller
-      5405.27 EUR | MP Edelmetalle | Paket: 50 x 1 g, CombiBar verschiedene Hersteller, 50 x 1 g
-      5401.00 EUR | Heubach Edelmetalle | Paket: 50 x 1 g, CombiBar verschiedene Hersteller, 50 x 1 g
-      5387.83 EUR | ESG Edelmetall-Service | Paket: 50 x 1 g, CombiBar Degussa, LBMA-zertifiziert, 50 x 1 g
-[Ankauf] CombiBar 50 × 1 g: 5427.28 EUR bei philoro Edelmetalle
+       352.71 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1993
+       352.71 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1994
+       352.71 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1995
+       352.71 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1996
+       352.71 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1997
+       352.71 EUR | Heubach Edelmetalle | Krügerrand, Einheit: 1/10 oz, Jahrgang: 1998
+[Ankauf] Krügerrand 1/10 oz: 352.71 EUR bei Heubach Edelmetalle
+      5377.93 EUR | philoro Edelmetalle | Paket: 50 x 1 g, UnityBox philoro, LBMA-zertifiziert
+      5377.93 EUR | philoro Edelmetalle | Paket: 50 x 1 g, philoro
+      5370.93 EUR | philoro Edelmetalle | Paket: 50 x 1 g, CombiBar verschiedene Hersteller
+      5351.99 EUR | MP Edelmetalle | Paket: 50 x 1 g, CombiBar verschiedene Hersteller, 50 x 1 g
+      5334.31 EUR | Heubach Edelmetalle | Paket: 50 x 1 g, CombiBar verschiedene Hersteller, 50 x 1 g
+      5331.00 EUR | ESG Edelmetall-Service | Paket: 50 x 1 g, CombiBar Degussa, LBMA-zertifiziert, 50 x 1 g
+[Ankauf] CombiBar 50 × 1 g: 5377.93 EUR bei philoro Edelmetalle
